@@ -13,3 +13,7 @@ def test_02():
 def test_03():
     assert 1
     print("Test 03")
+
+def test_04():
+    assert 1
+    print("Test 04")
